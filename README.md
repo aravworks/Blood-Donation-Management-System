@@ -5,47 +5,6 @@
 
 ---
 
-# 📌 Table of Contents
-
-1. [Project Overview](#-project-overview)
-2. [Problem Statement](#-problem-statement)
-3. [Proposed Solution](#-proposed-solution)
-4. [Project Objectives](#-project-objectives)
-5. [Target Users](#-target-users)
-6. [Core Features](#-core-features)
-7. [Advanced Features](#-advanced-features)
-8. [Donor Management](#-donor-management)
-9. [Hospital Management](#-hospital-management)
-10. [Blood Bank Management](#-blood-bank-management)
-11. [Blood Inventory System](#-blood-inventory-system)
-12. [Emergency Blood Request System](#-emergency-blood-request-system)
-13. [Donation Drive Management](#-donation-drive-management)
-14. [Map & Location Services](#-map--location-services)
-15. [Notification System](#-notification-system)
-16. [Analytics & Dashboard](#-analytics--dashboard)
-17. [AI/ML Features](#-aiml-features)
-18. [Smart Blood Matching](#-smart-blood-matching)
-19. [Authentication & Authorization](#-authentication--authorization)
-20. [Security & Privacy](#-security--privacy)
-21. [Audit Logging](#-audit-logging)
-22. [Database Architecture](#-database-architecture)
-23. [System Workflow](#-system-workflow)
-24. [Technology Stack](#-technology-stack)
-25. [Recommended Folder Structure](#-recommended-folder-structure)
-26. [Application Modules](#-application-modules)
-27. [API Architecture](#-api-architecture)
-28. [Analytics Architecture](#-analytics-architecture)
-29. [AI/ML Architecture](#-aiml-architecture)
-30. [Development Roadmap](#-development-roadmap)
-31. [Amendments & Future Enhancements](#-amendments--future-enhancements)
-32. [Testing Strategy](#-testing-strategy)
-33. [Deployment](#-deployment)
-34. [Environment Variables](#-environment-variables)
-35. [Important Considerations](#-important-considerations)
-36. [Future Scope](#-future-scope)
-
----
-
 # 🩸 Project Overview
 
 **Smart Blood Network** is a web-based blood donation and management platform designed to digitally connect:
